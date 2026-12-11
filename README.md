@@ -66,6 +66,8 @@ El script:
 
 Las 5 bolsas comparten la proporción 9:16 y las 12 tarjetas la 16:9.
 
+El `favicon.png` y el `apple-touch-icon.png` se derivaron del logo del gato. El `og.jpg` usa ese mismo logo compuesto sobre el fondo crema para que la transparencia no se vea negra al compartir el enlace.
+
 ## Ejecutar localmente
 
 Los módulos ES no cargan desde `file://`, así que se necesita un servidor local:

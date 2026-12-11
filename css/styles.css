@@ -107,6 +107,7 @@ svg { flex-shrink: 0; }
 
 .enlace { color: var(--rojo); font-weight: 600; text-underline-offset: 3px; }
 .enlace--claro { color: var(--blanco); }
+.aviso { margin-top: 16px; padding: 14px 16px; background: var(--blanco); border: 1px solid rgb(78 52 46 / .15); border-radius: var(--r-md); }
 
 /* ---------- Secciones ---------- */
 .hero, .seccion { padding: 48px var(--gutter); }

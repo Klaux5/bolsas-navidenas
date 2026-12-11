@@ -1,0 +1,15 @@
+# Fotos originales sin optimizar (pueden contener ubicación GPS en los metadatos)
+originales/
+
+# Registros comerciales y datos de clientes: nunca al repositorio
+datos/
+*.xlsx
+*.csv
+*.pbix
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/

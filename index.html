@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bolsas navideñas en Manizales | Con tarjeta adhesiva</title>
+  <meta name="description" content="Bolsas navideñas grandes y pequeñas, cada una con tarjeta adhesiva de diseño propio. Pide por WhatsApp. Entrega a domicilio en Manizales.">
+  <meta name="theme-color" content="#D62828">
+
+  <!-- Vista previa al compartir el enlace (WhatsApp, Facebook). Reemplazar el dominio tras el despliegue. -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:title" content="Bolsas navideñas en Manizales">
+  <meta property="og:description" content="Con tarjeta adhesiva de diseño propio. Pide por WhatsApp, entrega a domicilio en Manizales.">
+  <meta property="og:image" content="https://TU-PROYECTO.pages.dev/assets/img/og.jpg">
+  <meta property="og:image:alt" content="Tarjeta adhesiva con un gatito naranja dormido">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <link rel="icon" href="assets/img/favicon.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/montserrat-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/pacifico-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="saltar" href="#productos">Ir a los productos</a>
+
+  <main>
+    <!-- 1. Hero -->
+    <section class="hero">
+      <svg class="hero__deco" aria-hidden="true" viewBox="0 0 320 60" focusable="false">
+        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M40 18l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/>
+          <path d="M160 8l2.4 5.6 5.6.8-4 4 .8 5.6-4.8-2.4-4.8 2.4.8-5.6-4-4 5.6-.8z"/>
+          <path d="M280 22l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/>
+        </g>
+      </svg>
+      <p class="hero__script">Feliz Navidad</p>
+      <h1 class="hero__titulo">Bolsas navideñas con tarjeta de diseño propio</h1>
+      <p class="hero__texto">
+        Cada bolsa incluye una tarjeta adhesiva. Elige diseños y cantidades,
+        y envía tu pedido por WhatsApp.
+      </p>
+      <ul class="hero__datos">
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7M7 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg>
+          Domicilio en Manizales
+        </li>
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7c-2-4-6-4-6-1.5S10 7 12 7zM12 7c2-4 6-4 6-1.5S14 7 12 7z"/></svg>
+          Tarjeta adhesiva incluida
+        </li>
+      </ul>
+      <a class="btn btn--primario" href="#productos">Ver las bolsas</a>
+    </section>
+
+    <!-- 2. Productos (se pintan desde js/catalogo.js) -->
+    <section id="productos" class="seccion" aria-labelledby="productos-titulo">
+      <h2 id="productos-titulo" class="seccion__titulo">Elige tus bolsas</h2>
+      <p class="seccion__intro">
+        Precio por unidad, tarjeta incluida. El diseño de la tarjeta que acompaña cada bolsa es sorpresa.
+      </p>
+      <div id="productos-lista"></div>
+      <noscript>
+        <p class="aviso">Para elegir cantidades activa JavaScript, o escríbenos directamente por WhatsApp.</p>
+      </noscript>
+    </section>
+
+    <!-- 3. Tarjetas adhesivas -->
+    <section class="seccion seccion--rosa" aria-labelledby="tarjetas-titulo">
+      <h2 id="tarjetas-titulo" class="seccion__titulo">12 diseños de tarjeta</h2>
+      <p class="seccion__intro">Ilustraciones hechas desde cero. Cada bolsa lleva una, al azar.</p>
+      <div id="carrusel" class="carrusel">
+        <ul id="carrusel-pista" class="carrusel__pista" role="list"></ul>
+      </div>
+      <button id="carrusel-pausa" class="btn btn--outline carrusel__pausa" type="button" aria-pressed="false" aria-controls="carrusel">Pausar</button>
+    </section>
+
+    <!-- 4. Cómo funciona -->
+    <section class="seccion" aria-labelledby="pedido-titulo">
+      <h2 id="pedido-titulo" class="seccion__titulo">Cómo pedir</h2>
+      <ol class="pasos">
+        <li><strong>Elige</strong> el diseño y la cantidad de cada bolsa.</li>
+        <li><strong>Envía</strong> el pedido por WhatsApp: el mensaje se arma solo con el total.</li>
+        <li><strong>Acordamos</strong> el pago y el domicilio. El valor del domicilio depende de tu barrio y se confirma por WhatsApp.</li>
+      </ol>
+      <p class="seccion__intro">¿Tienes una pregunta? <a data-whatsapp-contacto href="#" class="enlace">Escríbenos por WhatsApp</a>.</p>
+    </section>
+  </main>
+
+  <!-- 5. Footer -->
+  <footer class="footer">
+    <p class="footer__script">Bolsas navideñas</p>
+    <p>Manizales, Caldas · <a data-whatsapp-contacto href="#" class="enlace enlace--claro">WhatsApp</a></p>
+    <p class="footer__privacidad">
+      Este sitio no usa cookies ni recopila datos. La información que compartas por WhatsApp
+      (nombre, dirección) se usa solo para coordinar tu pedido y entrega, y no se comparte con terceros.
+      Puedes pedir que la eliminemos escribiendo al mismo WhatsApp.
+    </p>
+    <p class="footer__legal">© <span id="anio"></span></p>
+  </footer>
+
+  <!-- Barra fija de pedido -->
+  <div class="barra" role="region" aria-label="Resumen del pedido">
+    <div class="barra__resumen" aria-live="polite">
+      <span id="barra-unidades" class="barra__unidades">0 bolsas</span>
+      <span id="barra-total" class="barra__total">$0</span>
+    </div>
+    <a id="barra-boton" class="btn btn--primario barra__boton is-disabled" href="#productos"
+       aria-disabled="true" rel="noopener">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h6M9 13.5h4"/></svg>
+      <span class="barra__texto">Elige tus bolsas</span>
+    </a>
+  </div>
+</body>
+</html>

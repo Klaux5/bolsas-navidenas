@@ -13,3 +13,7 @@ Thumbs.db
 .vscode/
 .idea/
 __pycache__/
+
+# Cloudflare / Wrangler
+.wrangler/
+node_modules/

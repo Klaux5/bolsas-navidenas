@@ -1,4 +1,4 @@
-# Cabeceras para Cloudflare Pages (este archivo no se sirve como página).
+# Cabeceras para Cloudflare Workers (este archivo no se sirve como página).
 /*
   Content-Security-Policy: default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'
   X-Content-Type-Options: nosniff

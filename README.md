@@ -32,7 +32,9 @@ Para optimizar imágenes se usa Python 3 con Pillow.
 │   ├── fonts/                 woff2 + licencias OFL
 │   └── img/                   bolsas/, tarjetas/, og.jpg, favicon.png, apple-touch-icon.png
 ├── scripts/optimizar_imagenes.py
-├── _headers                   Cabeceras de seguridad y caché (Cloudflare Pages)
+├── wrangler.jsonc              Configuración del Worker y static assets
+├── .assetsignore               Archivos que no se publican
+├── _headers                   Cabeceras de seguridad y caché (Cloudflare Workers)
 └── originales/                Fotos sin procesar (ignorada por git)
 ```
 
@@ -77,15 +79,19 @@ python -m http.server 8000
 # http://localhost:8000
 ```
 
-## Despliegue (Cloudflare Pages)
+## Despliegue (Cloudflare Workers)
 
-Se descartó GitHub Pages porque sus condiciones de uso no permiten sitios orientados principalmente a transacciones comerciales. Cloudflare Pages se eligió por su plan gratuito, permitir uso comercial y leer el archivo `_headers`. Vercel Hobby está orientado a proyectos personales (para negocio, Pro) y Netlify free ahora funciona por créditos; ambos son alternativas válidas, pero Cloudflare encaja mejor con este sitio estático.
+El sitio se publica como un Worker con static assets, conectado a GitHub mediante Workers Builds. Se descartó GitHub Pages porque sus condiciones de uso no permiten sitios orientados principalmente a transacciones comerciales. Cloudflare Workers se eligió por su plan gratuito, permitir uso comercial y leer el archivo `_headers`.
 
-1. Subir el repositorio a GitHub.
-2. En Cloudflare: Workers & Pages → Create → Pages → conectar el repositorio.
-3. Framework preset: *None*. Build command: vacío. Output directory: `/`.
-4. Cada `git push` vuelve a desplegar el sitio.
-5. Con la URL final (`https://<proyecto>.pages.dev`), actualizar `og:image` en `index.html`.
+- URL de producción: `https://bolsas-navidenas.navidadmanizales.workers.dev`
+- Build command: vacío.
+- Deploy command: `npx wrangler deploy`.
+- Assets directory: `.` (definido en `wrangler.jsonc`).
+- Cada `git push` a `main` vuelve a desplegar el sitio.
+
+El archivo `.assetsignore` excluye del sitio publicado los archivos internos (`README.md`, `scripts/`, `.gitignore`, `wrangler.jsonc`). `_headers` sí se publica y Cloudflare lo procesa para aplicar las cabeceras.
+
+Para usar una URL propia, conecta un dominio en **Settings → Domains & Routes**. El dominio no está incluido en el plan gratuito.
 
 ## Privacidad
 

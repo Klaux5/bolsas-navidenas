@@ -1,0 +1,10 @@
+.git/
+.gitignore
+.assetsignore
+wrangler.jsonc
+README.md
+scripts/
+originales/
+node_modules/
+.wrangler/
+**/.gitkeep
